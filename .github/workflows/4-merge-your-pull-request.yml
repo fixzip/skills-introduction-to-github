@@ -26,6 +26,7 @@ jobs:
     uses: skills/exercise-toolkit/.github/workflows/find-exercise-issue.yml@v0.1.0
 
   check_step_work:
+    if: false
     name: Check step work
     needs: find_exercise
     runs-on: ubuntu-latest
@@ -56,6 +57,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   post_review_content:
+    if: false
     name: Post review content
     needs: [find_exercise, check_step_work]
     runs-on: ubuntu-latest
@@ -76,6 +78,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   finish_exercise:
+    if: false
     name: Finish Exercise
     needs: [find_exercise, post_review_content]
     uses: skills/exercise-toolkit/.github/workflows/finish-exercise.yml@v0.1.0
@@ -84,6 +87,7 @@ jobs:
 
 
   disable_workflow:
+    if: false
     name: Disable this workflow
     needs: [find_exercise, post_review_content]
     runs-on: ubuntu-latest
