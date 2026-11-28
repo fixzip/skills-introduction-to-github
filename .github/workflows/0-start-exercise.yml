@@ -27,6 +27,7 @@ jobs:
 
 
   post_next_step_content:
+    if: false
     name: Post next step content
     runs-on: ubuntu-latest
     needs: [start_exercise]
