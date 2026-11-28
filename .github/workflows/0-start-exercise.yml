@@ -16,6 +16,7 @@ env:
 
 jobs:
   start_exercise:
+    if: false
     if: |
       !github.event.repository.is_template
     name: Start Exercise
